@@ -119,6 +119,6 @@ SQLite database is stored at `/data/keepalive.db` inside the container, mounted 
 
 ## Docker Notes
 
-The `playwright` npm package version must match the Playwright Docker base image tag (e.g. both `1.61.1`). Mismatches cause `Executable doesn't exist at /ms-playwright/...` errors on login tests.
+The `playwright` npm package version must match the Playwright Docker base image tag (e.g. both `1.65.1` in `package.json` and `FROM mcr.microsoft.com/playwright:v1.65.1-jammy`). Mismatches cause `Executable doesn't exist at /ms-playwright/...` errors on login tests.
 
 MIT
